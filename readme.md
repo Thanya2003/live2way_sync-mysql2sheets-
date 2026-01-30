@@ -56,7 +56,7 @@ MySQL Database
 
 ---
 
-## 🔁 Data Flow
+## Data Flow
 
 ### Google Sheet → MySQL
 1. User edits a business column (`name`, `email`)
